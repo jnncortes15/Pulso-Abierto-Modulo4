@@ -101,7 +101,7 @@ npm run preview
 
 ## Publicación
 
-El código fuente se encuentra alojado en GitHub y la aplicación se publica mediante Vercel.
+El código fuente se encuentra alojado en GitHub y la aplicación está publicada mediante Vercel.
 
 **Repositorio GitHub:**
 
@@ -109,7 +109,7 @@ https://github.com/jnncortes15/Pulso-Abierto-Modulo4
 
 **Aplicación publicada en Vercel:**
 
-Pendiente de incorporar la dirección pública después de completar el despliegue.
+https://pulso-abierto-modulo4-delta.vercel.app/
 
 ## Mejora de mantenibilidad
 
@@ -132,8 +132,7 @@ Después de realizar este cambio se ejecutaron las pruebas automatizadas y la co
 | Navegación y funcionalidades principales | Correcto |
 | Persistencia de favoritos | Correcto |
 | Diseño adaptable | Correcto |
-| Publicación en Vercel | Pendiente de verificar |
+| Análisis de código (Oxlint) | Ejecutado: 0 errores y 1 advertencia |
+| Publicación en Vercel | Correcto: aplicación publicada y accesible |
 
 **Fecha de verificación:** 03/12/2026.
-
-**Nota:** La dirección pública de Vercel y el resultado definitivo del despliegue se incorporarán una vez completada la publicación.
