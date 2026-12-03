@@ -1,0 +1,228 @@
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #F4EFFB;
+  background: #171321;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --fondo: #171321;
+  --fondo-secundario: #211A32;
+  --tarjeta: #2B2140;
+  --borde: #49365F;
+
+  --texto: #F4EFFB;
+  --texto-secundario: #B7AACB;
+
+  --lila: #B99AF7;
+  --lavanda: #D5B8FF;
+  --violeta: #925CFF;
+
+  --sombra: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(146, 92, 255, 0.13),
+      transparent 35%
+    ),
+    var(--fondo);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 55px 20px;
+}
+
+/* ENCABEZADO */
+
+h1 {
+  color: var(--texto);
+  font-size: 2.7rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+h1::first-letter {
+  color: var(--lavanda);
+}
+
+h3 {
+  color: var(--lavanda);
+  font-size: 1.35rem;
+  margin: 0;
+}
+
+p {
+  color: var(--texto-secundario);
+  line-height: 1.6;
+}
+
+/* FORMULARIO DE BÚSQUEDA */
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin: 38px 0;
+  padding: 25px;
+  background: var(--fondo-secundario);
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+}
+
+label {
+  color: var(--texto);
+  font-weight: 600;
+}
+
+input,
+select {
+  padding: 12px 15px;
+  border: 1px solid var(--borde);
+  border-radius: 9px;
+  background: #171321;
+  color: var(--texto);
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--lila);
+  box-shadow: 0 0 0 3px rgba(185, 154, 247, 0.15);
+}
+
+/* BOTONES */
+
+button {
+  padding: 12px 20px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #925CFF, #B99AF7);
+  color: #171321;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 18px rgba(146, 92, 255, 0.35);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--lavanda);
+  outline-offset: 3px;
+}
+
+/* ENLACES */
+
+a {
+  color: var(--lila);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--lavanda);
+  text-decoration: underline;
+}
+
+/* TARJETAS DE CRIPTOMONEDAS */
+
+.lista-criptomonedas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 32px;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 26px;
+  background: linear-gradient(145deg, #2B2140, #211A32);
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+  border-color: var(--violeta);
+}
+
+.tarjeta p {
+  color: var(--lavanda);
+  font-size: 1.55rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.tarjeta button {
+  margin-top: 8px;
+}
+
+/* MENSAJES Y ESTADOS */
+
+[role="status"] {
+  margin: 20px 0;
+}
+
+[role="alert"] {
+  color: #FF9CBF;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  main {
+    width: 95%;
+    padding: 30px 10px;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input,
+  select,
+  form button {
+    width: 100%;
+  }
+
+  .lista-criptomonedas {
+    grid-template-columns: 1fr;
+  }
+}
